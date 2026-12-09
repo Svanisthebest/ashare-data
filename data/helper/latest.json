@@ -1,11 +1,11 @@
 {
- "plan_date": "20261208",
- "csv": "data/plan/20261208.csv",
- "md": "data/plan/20261208.md",
+ "plan_date": "20261209",
+ "csv": "data/plan/20261209.csv",
+ "md": "data/plan/20261209.md",
  "rules": "data/helper/rules.json",
  "version": "v1.6",
- "csv_sha256": "5de5a9cc05635334",
+ "csv_sha256": "179bc9b7e6c94d3f",
  "rules_sha256": "dbbd66c9f59d4ca2",
  "universe": "data/helper/universe.txt",
- "generated": "2026-12-08 11:43 UTC"
+ "generated": "2026-12-09 11:41 UTC"
 }
