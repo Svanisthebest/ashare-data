@@ -1,0 +1,2 @@
+﻿code,name,market,change_pct,deviation,days,board,rule_code,rule,is_today
+688066,*ST航图,SH,3.13,-62.3,11,5,7,连续三十个交易日内日收盘价涨跌幅偏离值累计达到-70%,True
